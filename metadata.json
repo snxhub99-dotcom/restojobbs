@@ -1,0 +1,7 @@
+{
+  "name": "Resto Jobs – Premium Brand",
+  "description": "Premium hospitality recruitment agency website with AI-powered features for restaurant owners, featuring elegant gold-on-black design.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
